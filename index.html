@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="utf-8">
+    <title>yakiniku</title>
+    <meta name="description" content="美味しい焼肉です">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="shortcut icon" href="img/logo.png">
+    <link rel="stylesheet" href="https://unpkg.com/ress/dist/ress.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@200..900&display=swap" rel="stylesheet">
+    <!-- プラグイン「slick」のcssを読み込む -->
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css">
+    <link rel="stylesheet" type="text/css"
+        href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick-theme.css">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <div class="header-logo">
+                <h1>
+                    <img src="img/logo.png" alt="">
+
+                </h1>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <nav>
+                <img class="nav-logo" src="img/white-logo.png" alt="">
+                <ul class="pc-nav">
+                    <li><a href="#menu">メニュー紹介</a></li>
+                    <li><a href="#store-access">店舗情報・アクセス</a></li>
+                    <li><a href="#reservation-inquiry">予約・お問い合わせ</a></li>
+                </ul>
+            </nav>
+        </div>
+
+    </header>
+
+    <main>
+
+        <div class="main-visual">
+            <img src="img/mainvisual.png" alt="">
+            <img src="img/mainvisual2.jpg" alt="">
+            <img src="img/mainvisual3.jpg" alt="">
+            <p>路地裏にひっそり<br>
+                炭火の香り</p>
+        </div>
+
+        <section class="concept fadein">
+            <h2 class="title">コンセプト</h2>
+            <p class="text">路地裏にひっそりと構えた、炭火焼の店、焔。<br>
+                静かな炎がもたらす香りと旨味に、<br>
+                ゆるやかな時間を添えておもてなしします。
+            </p>
+        </section>
+
+        <section class="menu fadein" id="menu">
+            <div class="container">
+                <h2 class="title">メニュー紹介</h2>
+                <ul class="menu-items">
+                    <li class="menu-item">
+                        <h3 class="sub-title">炭火焼</h3>
+                        <dl>
+                            <dt>厚切り炭火タン</dt>
+                            <dd>￥999</dd>
+                            <dt>炭火上カルビ</dt>
+                            <dd>￥999</dd>
+                            <dt>タレ漬けカルビ</dt>
+                            <dd>￥999</dd>
+                            <dt>炭火ハラミ</dt>
+                            <dd>￥999</dd>
+                        </dl>
+                    </li>
+                    <li class="menu-item">
+                        <h3 class="sub-title">一品・小鉢</h3>
+                        <dl>
+                            <dt>炭香る和だしの牛すじ煮込み</dt>
+                            <dd>￥999</dd>
+                            <dt>焼き野菜の盛り合わせ</dt>
+                            <dd>￥999</dd>
+                            <dt>白菜キムチ</dt>
+                            <dd>￥999</dd>
+                            <dt>香味だれの冷やしトマト</dt>
+                            <dd>￥999</dd>
+                        </dl>
+                    </li>
+                    <li class="menu-item">
+                        <h3 class="sub-title">ご飯・〆</h3>
+                        <dl>
+                            <dt>石焼和風ビビンバ</dt>
+                            <dd>￥999</dd>
+                            <dt>出汁香る冷麺</dt>
+                            <dd>￥999</dd>
+                        </dl>
+                    </li>
+                    <li class="menu-item">
+                        <h3 class="sub-title">甘味</h3>
+                        <dl>
+                            <dt>ほうじ茶プリン</dt>
+                            <dd>￥999</dd>
+                            <dt>黒蜜きなこアイス</dt>
+                            <dd>￥999</dd>
+                        </dl>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="store-access fadein" id="store-access">
+            <div class="second-container">
+                <h2 class="title">店舗情報・アクセス</h2>
+                <h3 class="sub-title">店舗情報</h3>
+                <dl class="information-table">
+                    <dt>住所：</dt>
+                    <dd>〇〇県〇〇市　〇〇ー〇</dd>
+                    <dt>営業時間：</dt>
+                    <dd>17:00~23:00</dd>
+                    <dt>定休日：</dt>
+                    <dd>火曜日</dd>
+                    <dt>席数：</dt>
+                    <dd>カウンター　6席/テーブル　4席</dd>
+                    <dt>駐車場：</dt>
+                    <dd>なし（近隣のにコインパーキングあり）</dd>
+                </dl>
+
+                <h3 class="sub-title">アクセス</h3>
+                <p>JR〇〇駅から徒歩5分 </p>
+                <div class="map">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3218.0346188157455!2d137.96886740000002!3d36.238653!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x601d0e850a9a5999%3A0x902d0e20fabcf654!2z5p2-5pys5Z-O!5e0!3m2!1sja!2sjp!4v1764221181765!5m2!1sja!2sjp"
+                        width="800" height="480" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </section>
+
+        <section class="reservation-inquiry fadein" id="reservation-inquiry">
+            <div class="second-container">
+                <h2 class="title">予約・お問い合わせ</h2>
+                <h3 class="sub-title">電話予約</h3>
+                <dl class="information-table">
+                    <dt>TEL：</dt>
+                    <dd>〇〇〇ー〇〇〇〇ー〇〇〇〇</dd>
+                    <dt>受付時間：</dt>
+                    <dd>16:00~22:30</dd>
+                </dl>
+
+                <h3 class="sub-title">Web予約</h3>
+                <a href="#" class="btn">Web予約はこちら</a>
+
+                <div class="contact-form">
+                    <form action="#" method="post">
+                        <div class="form-area">
+                            <label for="name">お名前：</label>
+                            <input id="name" type="text" name="name" autocomplete="name" />
+                        </div>
+
+                        <div class="form-area">
+                            <label for="email">メールアドレス：</label>
+                            <input id="email" type="email" name="email" autocomplete="email" />
+                        </div>
+
+                        <div class="form-area">
+                            <label for="num">お電話番号：</label>
+                            <input id="num" type="tel" name="phone-number">
+                        </div>
+
+                        <div class="form-area">
+                            <label for="message">お問い合わせ内容：</label>
+                            <textarea id="message" name="comment" cols="30" rows="3"></textarea>
+                        </div>
+
+                        <input class="submit-btn btn" type="submit" value="送信">
+                    </form>
+                </div>
+
+
+                <h3 class="sub-title">注意事項</h3>
+                <ul class="note-lists">
+                    <li class="note-list">満席になる場合が多い為事前のご予約をおすすめしております。</li>
+                    <li class="note-list">2名様〜のご案内となります。</li>
+                    <li class="note-list">当日のキャンセルはお電話でお願いいたします。</li>
+                </ul>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <ul class="footer-lists">
+                <li><a href="">Instagram</a></li>
+                <li><a href="">X</a></li>
+                <li><a href="">Facebook</a></li>
+            </ul>
+            <div class="footer-logo">
+                <img src="img/logo.png" alt="">
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- プラグイン「slick」のjsを読み込む -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
